@@ -1,0 +1,1 @@
+see https://web.archive.org/web/20090518173746/http://wiki.activerdf.org/GettingStartedGuide
